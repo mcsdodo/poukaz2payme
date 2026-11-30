@@ -5,6 +5,15 @@ PAY by square QR code for a bank app.
 
 **Open the app: <https://mcsdodo.github.io/poukaz2payme/>**
 
+<p>
+  <img src="docs/screenshots/start.png" width="260" alt="Start screen: take a photo of the form, or pick one from the gallery">
+  <img src="docs/screenshots/fields.png" width="260" alt="Result screen: the fields to check against the form">
+  <img src="docs/screenshots/payment.png" width="260" alt="Result screen: the payme link and the PAY by square QR">
+</p>
+
+The screenshots show fake payment data. The fields were filled in by hand, so each field has
+the "ručne" badge. After a scan, the badge shows the source of the field.
+
 The barcode decode and the OCR run in the browser. No image leaves the device. The app has no server, and a Content Security Policy in `index.html` blocks
 requests to other origins.
 
